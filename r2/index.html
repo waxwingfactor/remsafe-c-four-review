@@ -109,12 +109,12 @@
         <li>Press <b>Save</b> (or Ctrl/⌘ + Enter). Notes are saved on this page, and clicking a note's time jumps the video there.</li>
       </ol>
     </div>
-    <p class="note-q" style="max-width:380px">These are the updated cuts. Each video has a website version and an Amazon version, which leaves the web address off the end card. Choose one in the menu above each video. Under each video, "Still open" lists what is not done yet and which shots are not yet full HD. In the shots where a hand holds the remote, its buttons are grey, while the real remote's are black. Your notes on the first cuts are on the <a href="../">first review page</a>.</p>
+    <p class="note-q" style="max-width:380px">These are the updated cuts. Each video has a website version and an Amazon version, which leaves the web address off the end card. Choose one in the menu above each video. Under each video, "Still open" lists what is not done yet and which shots are not yet full HD. In the shots where a hand holds the remote, its buttons are grey, while the real remote's are black. Videos 1, 2 and 4 are new cuts made from your notes of 9 December; those notes stay under each video, marked "earlier cut". Your notes on the first cuts are on the <a href="../">first review page</a>.</p>
   </div>
   <nav class="nav" id="nav"></nav>
   <div id="videos"></div>
 </main>
-<footer class="wrap">Updated cuts · 8 December 2026 · video 6 added 9 December 2026</footer>
+<footer class="wrap">Updated cuts · 8 December 2026 · video 6 added 9 December 2026 · videos 1, 2 and 4 updated 15 December 2026</footer>
 <div class="lightbox" id="lightbox"><img alt=""></div>
 <div class="toast" id="toast"></div>
 
@@ -131,44 +131,50 @@ const VIDEOS = [
   "versions": [
    {
     "label": "Website version",
-    "version": "v1-r5-web",
-    "file": "../media/v1-r5-web.mp4"
+    "version": "v1-r7-web",
+    "file": "../media/v1-r7-web.mp4"
    },
    {
     "label": "Amazon version, without the web address",
-    "version": "v1-r5-amazon",
-    "file": "../media/v1-r5-amazon.mp4"
+    "version": "v1-r7-amazon",
+    "file": "../media/v1-r7-amazon.mp4"
    }
   ],
-  "poster": "../media/v1-r5.jpg",
+  "previous": [
+   "v1-r5-web",
+   "v1-r5-amazon"
+  ],
+  "poster": "../media/v1-r7.jpg",
   "issues": [
-   "When the thumb presses the up arrow, its tip lands just past the arrow, next to the 1 button.",
-   "In the shot with four windows, the chains and brackets are still white. The close-up shows the stainless steel chain.",
-   "Not full HD yet. Every shot is upscaled from a lower-resolution render, so fine detail looks soft."
+   "Only the shot with four windows (0:12 to 0:15) is full HD. The other shots are upscaled from lower-resolution renders and look softer."
   ]
  },
  {
   "n": 2,
   "title": "Hard-to-reach windows",
   "short": "Hard to reach",
-  "len": "0:24",
+  "len": "0:22",
   "blurb": "She can barely reach the winder above the kitchen sink. With the C-Four, the window opens from the remote.",
   "vo": "Struggling to reach your windows? Now there's a simple solution, designed specifically for Australian windows. Just press the remote to open or close your window. No stretching or struggling. Make everyday life easier. Discover the Remsafe C-Four Electric Window Winder.",
   "versions": [
    {
     "label": "Website version",
-    "version": "v2-r44-web",
-    "file": "../media/v2-r44-web.mp4"
+    "version": "v2-r68-web",
+    "file": "../media/v2-r68-web.mp4"
    },
    {
     "label": "Amazon version, without the web address",
-    "version": "v2-r44-amazon",
-    "file": "../media/v2-r44-amazon.mp4"
+    "version": "v2-r68-amazon",
+    "file": "../media/v2-r68-amazon.mp4"
    }
   ],
-  "poster": "../media/v2-r44.jpg",
+  "previous": [
+   "v2-r44-web",
+   "v2-r44-amazon"
+  ],
+  "poster": "../media/v2-r68.jpg",
   "issues": [
-   "Only 0:02 to 0:07 and 0:17 to 0:21 are full HD. The other shots are upscaled from lower-resolution renders and look softer."
+   "Only 0:02 to 0:05 and 0:15 to 0:19 are full HD. The shots from 0:06 to 0:15 are upscaled from lower-resolution renders and look softer."
   ]
  },
  {
@@ -192,8 +198,6 @@ const VIDEOS = [
   ],
   "poster": "../media/v3-r7.jpg",
   "issues": [
-   "In the open-plan room, the window only starts to open at the very end of the shot.",
-   "Your note at 0:21 on the first cut stops after \"the bracket is a bit lower on the opening part of the window and\". Could you add the rest here?",
    "Not full HD yet. Every shot is upscaled from a lower-resolution render, so fine detail looks soft."
   ]
  },
@@ -201,24 +205,28 @@ const VIDEOS = [
   "n": 4,
   "title": "Four windows, one remote",
   "short": "Four windows",
-  "len": "0:22",
+  "len": "0:20",
   "blurb": "Winding the windows one by one, or opening all four at once with a single remote.",
   "vo": "Meet the Remsafe C-Four Electric Window Winder. Opening four windows, one at a time? There's an easier way. Designed for Australian homes, the C-Four lets you operate up to four windows with a single remote. One button, four windows. It's that simple. See the Remsafe C-Four in action.",
   "versions": [
    {
     "label": "Website version",
-    "version": "v4-v7-web",
-    "file": "../media/v4-v7-web.mp4"
+    "version": "v4-v8-web",
+    "file": "../media/v4-v8-web.mp4"
    },
    {
     "label": "Amazon version, without the web address",
-    "version": "v4-v7-amazon",
-    "file": "../media/v4-v7-amazon.mp4"
+    "version": "v4-v8-amazon",
+    "file": "../media/v4-v8-amazon.mp4"
    }
   ],
-  "poster": "../media/v4-v7.jpg",
+  "previous": [
+   "v4-v7-web",
+   "v4-v7-amazon"
+  ],
+  "poster": "../media/v4-v8.jpg",
   "issues": [
-   "Only 0:08 to 0:11 and 0:17 to 0:18 are full HD. The other shots are upscaled from lower-resolution renders and look softer."
+   "The C-Four close-up (0:11 to 0:16) is not full HD yet: it is upscaled from a lower-resolution render and looks softer. The other shots are full HD."
   ]
  },
  {
@@ -303,7 +311,8 @@ async function api(path, opts = {}) {
   return txt ? JSON.parse(txt) : null;
 }
 const COLS = 'id,created_at,video,version,t,author,body,frame';
-const PAGE_VERSIONS = new Set(VIDEOS.flatMap(v => (v.versions || []).map(x => x.version)));
+const PAGE_VERSIONS = new Set(VIDEOS.flatMap(v => [...(v.versions || []).map(x => x.version), ...(v.previous || [])]));
+const current = (v, ver) => (v.versions || []).some(x => x.version === ver);
 const mine = n => PAGE_VERSIONS.has(n.version);
 const vlabel = ver => ver.endsWith('-amazon') ? 'Amazon version' : 'website version';
 VIDEOS.forEach(v => { if (v.versions) v.version = v.versions[0].version; });
@@ -462,7 +471,7 @@ function renderNotes(ui) {
     const c = el('div', 'n'); const h = el('div', 'h');
     if (n.t != null && ui.v.n) { const b = el('button', 't', fmt(n.t)); b.type = 'button'; b.title = 'Jump to this moment'; b.onclick = () => jump(ui, n.t); h.append(b); }
     h.append(el('b', null, n.author || 'Anonymous'), el('span', null, new Date(n.created_at).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })));
-    if (ui.v.n && n.version) h.append(el('span', 'tag', vlabel(n.version)));
+    if (ui.v.n && n.version) h.append(el('span', 'tag', current(ui.v, n.version) ? vlabel(n.version) : 'earlier cut'));
     if (tokens[n.id]) {
       const own = el('span', 'own'); const e = el('button', null, 'edit'), d = el('button', null, 'delete'); e.type = d.type = 'button';
       e.onclick = () => editNote(c, n); d.onclick = () => deleteNote(n); own.append(e, d); h.append(own);
@@ -477,7 +486,7 @@ function renderMarks(ui) {
   const d = ui.video.duration; if (!d) return;
   for (const n of NOTES.filter(n => n.video === ui.v.n && n.t != null)) {
     const b = el('button'); b.type = 'button'; b.style.left = (100 * n.t / d) + '%';
-    if (n.version !== ui.v.version) b.className = 'old';
+    if (!current(ui.v, n.version)) b.className = 'old';
     b.title = fmt(n.t) + ' · ' + (n.author || '') + ': ' + n.body.slice(0, 80); b.onclick = () => jump(ui, n.t); ui.marks.append(b);
   }
 }
@@ -516,7 +525,7 @@ $('#copyAll').onclick = async () => {
     const ns = NOTES.filter(n => n.video === v.n).sort((a, b) => (a.t ?? 1e9) - (b.t ?? 1e9));
     if (!ns.length) continue;
     out.push((v.n ? 'Video ' + v.n + ': ' : '') + v.title);
-    for (const n of ns) out.push('  ' + (n.t != null ? fmt(n.t) + '  ' : '') + (n.author || 'Anonymous') + ': ' + n.body.replace(/\n/g, ' ') + (n.version && v.n ? '  [' + vlabel(n.version) + ']' : '') + (n.frame ? '  [frame saved]' : ''));
+    for (const n of ns) out.push('  ' + (n.t != null ? fmt(n.t) + '  ' : '') + (n.author || 'Anonymous') + ': ' + n.body.replace(/\n/g, ' ') + (n.version && v.n ? '  [' + (current(v, n.version) ? vlabel(n.version) : 'earlier cut') + ']' : '') + (n.frame ? '  [frame saved]' : ''));
     out.push('');
   }
   const text = out.join('\n') || 'No notes yet.';
